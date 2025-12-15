@@ -74,16 +74,4 @@ public class OrderClient extends BaseClient {
                 .when()
                 .put(ORDERS_ENDPOINT + "/accept/");
     }
-
-    private static class CancelOrderRequest {
-        private final int track;
-
-        public CancelOrderRequest(int track) {
-            this.track = track;
-        }
-
-        public int getTrack() {
-            return track;
-        }
-    }
 }
